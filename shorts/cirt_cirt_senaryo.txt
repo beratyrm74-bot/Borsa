@@ -1,0 +1,19 @@
+ŞANS ESERİ BULUŞLAR #8 — CIRT CIRT (yaklaşık 36 sn, 9:16)
+
+SESLENDİRME (ElevenLabs · "Derin" · eleven_v4)
+Ayakkabılardaki cırt cırt, bir köpeğin tüylerine yapışan dikenler sayesinde var. 1941, İsviçre. Mühendis George de Mestral, köpeğiyle dağda yürüyüşe çıktı. Eve döndüğünde köpeğin tüyleri, dikenli tohumlarla doluydu. Çoğu kişi söylenip temizlerdi. Ama o, tohumları mikroskopla inceledi. Her birinin ucunda yüzlerce minik kanca vardı! Kancalar, tüylerdeki halkalara takılıyordu. Yıllarca uğraştı ve bu fikri kumaşa taşıdı. İşte cırt cırt böyle doğdu. Yani bazen büyük bir fikir... köpeğinin tüyünde saklıdır.
+
+SAHNELER
+0,0–5,1   KANCA     Ayakkabı kayışı açılıp kapanıyor: "CIRT!"
+5,1–7,6   DAĞ       İsviçre dağları. Kart: İsviçre, 1941.
+7,6–11,5  YÜRÜYÜŞ   George ve köpeği patikada; köpeğe dikenler yapışıyor. Kart: George de Mestral.
+11,5–15,3 EV        Köpek dikenlerle kaplı, George şaşkın.
+15,3–17,5 TEMİZLİK  George sinirle diken topluyor, sonra düşünüyor.
+17,5–20,2 MİKROSKOP George mikroskoba eğiliyor, ampul yanıyor.
+20,2–23,4 KANCALAR  Dev yakın plan: dikenin üstü kancalarla dolu.
+23,4–26,2 HALKALAR  Diken, halkalı yüzeye iniyor ve takılıyor (✓).
+26,2–29,7 YILLAR    George yorgun ama kararlı çalışıyor.
+29,7–31,7 DOĞUŞ     Siyah ve beyaz şeritler birleşiyor: "CIRT!"
+31,7–36,7 FİNAL     George ve mutlu köpeği; sinsi gülümseme.
+
+SES: "happy" müzik (−16 dB), cırt (zip) sesleri, ayak sesleri, sihir efektleri. −14 LUFS.
