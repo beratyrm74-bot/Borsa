@@ -1,0 +1,18 @@
+ŞANS ESERİ BULUŞLAR #6 — VULKANİZE KAUÇUK (yaklaşık 34 sn, 9:16)
+
+SESLENDİRME (ElevenLabs · "Derin" · eleven_v4)
+Araba lastikleri, sobaya düşen bir kaza sayesinde var. 1839, Amerika. O dönem kauçuk yazın eriyip yapışıyor, kışın taş gibi çatlıyordu. Mucit Charles Goodyear, yıllarca çözüm aradı. Borçları yüzünden defalarca hapse bile girdi. Anlatılana göre bir gün, kükürtle karıştırdığı kauçuğu sıcak sobanın üstüne düşürdü. Ama kauçuk erimedi! Sağlam ve esnek kaldı. Buna vulkanizasyon denir. Bugün dev bir lastik markası onun adını taşıyor. Ama işin ironisi şu: Goodyear'ın o şirketle hiçbir ilgisi yok.
+
+SAHNELER
+0,0–3,7   KANCA     Sokakta zıplayarak yuvarlanan lastik, soru işareti.
+3,7–6,2   SOKAK     1839 Amerika kasabası. Kart: ABD, 1839.
+6,2–8,8   YAZ       Güneş altında kauçuk top eriyip yayılıyor.
+8,8–10,7  KIŞ       Kar yağıyor, top ikiye çatlıyor.
+10,7–13,8 ATÖLYE    Goodyear tencerede karışım hazırlıyor. Kart: Charles Goodyear.
+13,8–16,7 HAPİS     Parmaklıklar ardında üzgün Goodyear, uçuşan paralar.
+16,7–21,7 SOBA      Elindeki kükürtlü kauçuğu sıcak sobaya düşürüyor.
+21,7–26,8 MAKRO     Kauçuk erimiyor (✓), esnekçe zıplıyor; "VULKANİZASYON".
+26,8–29,8 BUGÜN     Modern sokakta lastikçi, lastik yığınları.
+29,8–34,5 FİNAL     Silindir şapkalı Goodyear lastikçinin önünde omuz silkiyor.
+
+SES: "happy" müzik (−16 dB), zıplamalarda boing, düşüşte thud, vulkanizasyonda sihir efekti. −14 LUFS.
