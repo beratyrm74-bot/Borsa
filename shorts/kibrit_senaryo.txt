@@ -1,0 +1,17 @@
+ŞANS ESERİ BULUŞLAR #5 — KİBRİT (yaklaşık 33 sn, 9:16)
+
+SESLENDİRME (ElevenLabs · "Derin" · eleven_v4)
+Kibriti, bir eczacının kirli karıştırma çubuğu icat etti. 1826, İngiltere. Eczacı John Walker, ateş yakmak için kimyasallar karıştırıyordu. Anlatılana göre, çubuğun ucunda kuruyan topağı temizlemek için onu ocak taşına sürttü. Ve fışşş! Çubuk alev aldı. Walker, sürtünmeyle yanan bu çubukları satmaya başladı. Ama patent almadı. Başka biri fikri kopyaladı, adını "Lucifer" koydu ve servet kazandı. Yani bazen en parlak fikir... bir temizlik hatasıyla tutuşur.
+
+SAHNELER
+0,0–4,0   KANCA   Karanlıkta yanan çubuk, yakın plan; soru işareti.
+4,0–6,5   SOKAK   İngiliz kasabası, "ECZANE · J. WALKER" tabelası. Kart: İngiltere, 1826.
+6,5–10,9  ECZANE  Walker havanda karışım hazırlıyor. Kart: John Walker, eczacı.
+10,9–16,1 OCAK    Walker çubuğun ucundaki topağı ocak taşına sürtüyor.
+16,1–18,7 MAKRO   Çubuk taşta kayıyor, FIŞŞ! Alev alıyor.
+18,7–22,2 SATIŞ   Dükkân önünde müşteriler kutuları kapışıyor, para yağıyor.
+22,2–23,5 PATENT? Walker omuz silkiyor; kırmızı çarpı.
+23,5–28,1 LONDRA  Silindir şapkalı tüccar "LUCIFER" kutuları satıp zengin oluyor.
+28,1–33,0 FİNAL   Walker yanan kibriti tutuyor, sinsi gülümseme.
+
+SES: "mischief" müzik (−16 dB), fışşş anında darbe + sihir efekti, satışta kasa/para sesleri. Ses yüksekliği −14 LUFS.
