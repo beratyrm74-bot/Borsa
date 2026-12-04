@@ -1,0 +1,17 @@
+ŞANS ESERİ BULUŞLAR #7 — YAPIŞMAZ TAVA (yaklaşık 34 sn, 9:16)
+
+SESLENDİRME (ElevenLabs · "Derin" · eleven_v4)
+Yapışmaz tavalar, bozuk sanılan bir gaz tüpü sayesinde var. 1938, Amerika. Kimyager Roy Plunkett, buzdolapları için yeni bir gaz üzerinde çalışıyordu. Bir sabah tüpün vanasını açtı... ama hiç gaz çıkmadı! Oysa tüp boş değildi, hâlâ ağırdı. Merak edip tüpü kesip açtılar. İçinde gaz yerine beyaz, kaygan bir toz vardı. Hiçbir şey ona yapışmıyordu. İşte bu toz, bugün tavalarımızı kaplayan malzemenin ta kendisi. Yani bozuk sandığın şey bazen... mutfağın kahramanı olur.
+
+SAHNELER
+0,0–3,9   KANCA    Ocakta sallanan tavada kayan yumurta, soru işareti.
+3,9–6,4   SOKAK    1938 Amerika, laboratuvar binası. Kart: ABD, 1938.
+6,4–11,0  LAB      Roy buzdolabını gösteriyor. Kart: Roy Plunkett, kimyager · 27 yaşında.
+11,0–14,9 VANA     Roy vanayı açıyor, hiçbir şey çıkmıyor; soru işareti.
+14,9–17,7 AĞIR     Roy tüpü kaldırmaya çalışıyor, terliyor; yardımcısı şaşkın.
+17,7–19,7 KESME    Tüp kesiliyor, kıvılcımlar, ikiye ayrılıyor.
+19,7–25,1 TOZ      İçinden beyaz toz çıkıyor; üstüne düşen damla kayıp gidiyor (✓).
+25,1–29,1 BUGÜN    Modern mutfakta aşçı tavada yumurta çeviriyor, çocuk sevinçle izliyor.
+29,1–34,0 FİNAL    Roy elinde tavayla, kollarını kavuşturup sinsice gülümsüyor.
+
+SES: "mischief" müzik (−16 dB), vana tıkırtısı, kesme sesi, sihir efekti, kayma sesleri. −14 LUFS.
