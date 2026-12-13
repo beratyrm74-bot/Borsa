@@ -70,11 +70,23 @@ class BilancoSonuc:
     kar_buyuyor: bool = False
     borc_azaliyor: bool = False
     borcsuz: bool = False
+    kar_yakin: bool = False   # son çeyrek > 4 çeyrek önce, 3 adımın ≥2'si artış, son çeyrek > 0
+    borc_yakin: bool = False  # borç 3 bilançoda %5'ten fazla artmamış ya da varlıkların %1'inden az
+    kar_son2: bool = False    # son 2 çeyrek art arda artış, son çeyrek > 0
+    borc_kesin: bool = False  # borç 3 bilançoda gerçekten (borçsuzluk istisnası olmadan) azalmış
     not_: str = ""
+
+    @property
+    def izleme(self) -> bool:
+        return not self.gecti and not self.yakin and self.borc_kesin and self.kar_son2
 
     @property
     def gecti(self) -> bool:
         return self.kar_buyuyor and self.borc_azaliyor
+
+    @property
+    def yakin(self) -> bool:
+        return not self.gecti and ((self.kar_buyuyor and self.borc_yakin) or (self.borc_azaliyor and self.kar_yakin))
 
 
 def bilanco_degerlendir(kod: str, tablo: pd.DataFrame, grup: str) -> BilancoSonuc:
@@ -93,7 +105,10 @@ def bilanco_degerlendir(kod: str, tablo: pd.DataFrame, grup: str) -> BilancoSonu
     s.ceyrek_kar = q.to_dict()
     if len(q) == 4:
         v = q.values
-        s.kar_buyuyor = bool(v[1] > v[0] and v[2] > v[1] and v[3] > v[2] and v[3] > 0)
+        artis = int(v[1] > v[0]) + int(v[2] > v[1]) + int(v[3] > v[2])
+        s.kar_buyuyor = bool(artis == 3 and v[3] > 0)
+        s.kar_son2 = bool(v[2] > v[1] and v[3] > v[2] and v[3] > 0)
+        s.kar_yakin = bool(artis >= 2 and v[3] > v[0] and v[3] > 0)
 
     brut, net = finansal_borc(tablo)
     brut, net = brut[donemler[-3:]], net[donemler[-3:]]
@@ -101,8 +116,12 @@ def bilanco_degerlendir(kod: str, tablo: pd.DataFrame, grup: str) -> BilancoSonu
     tv = toplam_varlik(tablo)
     tv_son = tv.get(donemler[-1], np.nan) if len(tv) else np.nan
     b = brut.values
-    s.borcsuz = bool(pd.notna(tv_son) and tv_son > 0 and b.max() < 0.01 * tv_son)
-    s.borc_azaliyor = bool((b[0] > b[1] > b[2]) or s.borcsuz)
+    kucuk = bool(pd.notna(tv_son) and tv_son > 0 and b.max() < 0.01 * tv_son)
+    # borçsuz sayılması için borç hem çok küçük hem de artmamış olmalı
+    s.borcsuz = kucuk and b[2] <= b[0]
+    s.borc_kesin = bool(b[0] > b[1] > b[2])
+    s.borc_azaliyor = s.borc_kesin or s.borcsuz
+    s.borc_yakin = bool(s.borc_azaliyor or kucuk or b[2] <= b[0] * 1.05)
     return s
 
 
