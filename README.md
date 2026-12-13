@@ -1,6 +1,6 @@
 # Borsa — BIST 100 bilanço + destek taraması
 
-`python tara.py --son-donem 2026/9` →  `rapor/<tarih>/LISTE.md` (5 hisselik liste), `grafikler/*.png`, `tum_sonuclar.csv`.
+`python tara.py` (dönem otomatik; elle: `--son-donem 2026/9`) →  `rapor/<tarih>/LISTE.md` (5 hisselik liste), `grafikler/*.png`, `tum_sonuclar.csv`.
 
 - Mali tablolar: İş Yatırım (çeyreklik, TL). Kâr kümülatiften çeyrekliğe çevrilir.
 - Kriter: son 3 çeyrek art arda kâr artışı (son çeyrek > 0) **ve** son 3 bilançoda finansal borç sürekli azalış.

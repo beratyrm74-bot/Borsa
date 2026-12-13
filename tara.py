@@ -52,12 +52,18 @@ def grafik(kod: str, df: pd.DataFrame, ds: list[dict], ana: dict | None, yol: Pa
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--son-donem", default="2026/9", help="En son bilanço dönemi YYYY/M")
+    ap.add_argument("--son-donem", default=None, help="En son bilanço dönemi YYYY/M (boşsa: son biten çeyrek)")
     ap.add_argument("--cikti", default="rapor")
     ap.add_argument("--adet", type=int, default=5)
     a = ap.parse_args()
 
-    y, m = map(int, a.son_donem.split("/"))
+    if a.son_donem:
+        y, m = map(int, a.son_donem.split("/"))
+    else:  # son biten çeyrek; henüz açıklanmamış şirketlerde bir önceki döneme kendiliğinden düşülür
+        b = date.today()
+        y, m = b.year, (b.month - 1) // 3 * 3
+        if m == 0:
+            y, m = y - 1, 12
     periyotlar = veri.donemler((y, m), 8)  # son 3 bilanço + çeyreklik kar farkı için geriye 8 dönem
     kodlar = bist100.hisseler()
     klasor = Path(a.cikti) / f"{date.today():%Y-%m-%d}"
